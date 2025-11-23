@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@space-meridian/x402-express": "^0.7.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
